@@ -1,9 +1,13 @@
 ---
 name: make-focused-code-changes
-description: Implement, fix, refactor, or review code in an existing codebase with the smallest correct and coherent patch. Use for feature work, bug fixes, maintenance, test changes, and PR feedback when scope control, repository consistency, API compatibility, meaningful tests, and a reviewable diff matter. Prevent speculative design, unrelated cleanup, needless abstractions or dependencies, and low-value test expansion.
+description: Implement, fix, refactor, or review a bounded code change in an existing codebase with the smallest correct and coherent patch. Use only for a concrete feature, bug, maintenance change, test change, PR/diff, or narrowly scoped review target when scope control, repository consistency, API compatibility, meaningful tests, and a reviewable diff matter. Do not use for read-only whole-repository exploration, codebase familiarization, architecture mapping, broad audits, or requests to read, understand, or assess the entire codebase without a bounded change target.
 ---
 
 # Make Focused Code Changes
+
+## Apply only to bounded change work
+
+Use this workflow only to make a code change or review a bounded change, diff, or target. Do not reinterpret an explicit request for whole-codebase reading, architecture exploration, broad auditing, or general familiarization as a narrow change task. If this skill is loaded for such a request, follow the requested breadth and skip the patch-focused workflow unless the user later asks for a concrete change.
 
 ## Optimize for the smallest correct patch
 
