@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prevent Revision Leakage"
+  short_description: "Keep corrections and rejected ideas out of final artifacts"
+  default_prompt: "Use $prevent-revision-leakage to produce a clean final artifact that reflects only the current intended state."
