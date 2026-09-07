@@ -16,7 +16,7 @@ New top-level categories will be added only when the first real tool needs them.
 
 | Type | Tool | Purpose |
 | --- | --- | --- |
-| Skill | [`make-focused-code-changes`](skills/make-focused-code-changes/SKILL.md) | Produce minimal, correct, coherent, and reviewable code changes |
+| Skill | [`focused-code-work`](skills/focused-code-work/SKILL.md) | Diagnose, implement, refactor, and review bounded code tasks with current evidence and risk-based verification |
 | Skill | [`prevent-revision-leakage`](skills/prevent-revision-leakage/SKILL.md) | Keep corrections, rejected alternatives, and obsolete requirements out of final artifacts |
 
 ## Using a tool

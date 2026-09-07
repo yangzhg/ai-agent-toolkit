@@ -1,4 +1,0 @@
-interface:
-  display_name: "Focused Code Changes"
-  short_description: "Make minimal, correct, and reviewable code changes"
-  default_prompt: "Use $make-focused-code-changes to implement this request as a minimal, correct, well-tested code change."

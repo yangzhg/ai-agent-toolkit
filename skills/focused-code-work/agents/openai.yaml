@@ -1,0 +1,4 @@
+interface:
+  display_name: "Focused Code Work"
+  short_description: "Handle focused implementation, diagnosis, and review"
+  default_prompt: "Use $focused-code-work to resolve this bounded code task with current evidence, a coherent patch when requested, and risk-based verification."
